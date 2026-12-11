@@ -694,7 +694,7 @@ async function runSingle() {
             <div style="margin-bottom:8px;">
               ${adBadge(ad.tier, ad.status)}
               <span class="badge b-blue">Tanimoto: ${ad.max_tanimoto}</span>
-              <span class="badge b-blue">Maha-86d: ${ad.mahalanobis_86d} (P95=${ad.p95_threshold})</span>
+              <span class="badge b-blue">Maha-91d: ${ad.mahalanobis_91d} (P95=${ad.p95_threshold})</span>
             </div>
             <div style="font-size:12.5px;color:#475569;word-break:break-all;">
               <b>Canonical SMILES:</b> <code>${d.canonical_smiles}</code><br>
@@ -744,7 +744,7 @@ async function runMixture() {
     if (!d.ok) { out.innerHTML = `<div class="err">${d.error}</div>`; return; }
     const m = d.mixture_prediction;
     const rCls = m.predicted_regime === 'Synergistic' ? 'b-red' : (m.predicted_regime === 'Antagonistic' ? 'b-blue' : 'b-green');
-    const cfBars = d.counterfactual_attribution.map(c => `
+    const cfBars = (d.counterfactual_reliance || d.counterfactual_attribution || []).map(c => `
       <div class="bar-row">
         <div>${c.compartment.replaceAll('_', ' ')}</div>
         <div class="bar-bg"><div class="bar-fill" style="width:${c.share_pct}%;background:#3b5274"></div></div>
@@ -940,7 +940,7 @@ class NeuroMixHandler(BaseHTTPRequestHandler):
                             "Canonical_SMILES": res["canonical_smiles"],
                             "AD_Tier": res["applicability_domain"]["tier"],
                             "Max_Tanimoto": res["applicability_domain"]["max_tanimoto"],
-                            "Maha_86d": res["applicability_domain"]["mahalanobis_86d"],
+                            "Maha_91d": res["applicability_domain"]["mahalanobis_91d"],
                             "BBB_Perm": round(bbb_p, 4),
                             "Max_CYP_Inh": round(cyp_max, 4),
                             "ZF_ActivityScore": res["dnt_risks"]["AO:ZF_Tanguay_ActivityScore"]["probability"],
@@ -951,7 +951,7 @@ class NeuroMixHandler(BaseHTTPRequestHandler):
                     else:
                         rows.append({
                             "Name": name.strip(), "Canonical_SMILES": smi.strip(),
-                            "AD_Tier": "Excluded", "Max_Tanimoto": "", "Maha_86d": "",
+                            "AD_Tier": "Excluded", "Max_Tanimoto": "", "Maha_91d": "",
                             "BBB_Perm": "", "Max_CYP_Inh": "", "ZF_ActivityScore": "",
                             "Cortical_MEA": "", "Cortical_Neurite": "", "Status": res["error"],
                         })

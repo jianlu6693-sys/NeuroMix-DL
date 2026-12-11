@@ -396,6 +396,7 @@ class NeuroMixPredictor:
                 "max_mahalanobis": round(max(enc_a["mahalanobis"], enc_b["mahalanobis"]), 2),
             },
             "counterfactual_reliance": cf_sorted,
+            "counterfactual_attribution": cf_sorted,
             "suggested_assay": self.assay_suggestions.get(dom_comp, ""),
             "disclaimer": (
                 "Layer 3 neural predictions derive from 2D non-metabolizing glioma screens; "
