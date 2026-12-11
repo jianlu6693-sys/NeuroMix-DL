@@ -1,0 +1,237 @@
+ke_id,ke_name,ke_type,compartment,source
+Event:887,"Inhibition, NADH-ubiquinone oxidoreductase  (complex I)",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:888,"Binding of inhibitor, NADH-ubiquinone oxidoreductase (complex I)",MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:177,"Increase, Mitochondrial dysfunction",KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:889,"Proteostasis, impaired",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:188,Neuroinflammation,KeyEvent,Microglia_Glia_Immune,AOP-Wiki
+Event:890,Degeneration of dopaminergic neurons of the nigrostriatal pathway,KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:896,Parkinsonian motor deficits,AdverseOutcome,Neuron_Network_Behavior,AOP-Wiki
+Event:239,"Activation, Pregnane-X receptor, NR1I2",MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:319,"Loss, Cochlear function",AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:280,"Thyroxine (T4) in neuronal tissue, Decreased",KeyEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:281,"Thyroxine (T4) in serum, Decreased",KeyEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:295,"Induction, Upregulation of glucuronyltransferase activity",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:757,"Hippocampal anatomy, Altered",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:758,"Hippocampal Physiology, Altered",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:756,"Hippocampal gene expression, Altered",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:961,"Increased, Clearance of thyroxine from serum",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:64,"Reduction, Ionotropic GABA receptor chloride channel conductance",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:616,"Occurrence, A paroxysmal depolarizing shift",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:613,"Occurrence, Epileptic seizure",AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:667,"Binding at picrotoxin site, iGABAR chloride channel",MolecularInitiatingEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:669,"Reduction, Neuronal synaptic inhibition",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:682,"Generation, Amplified excitatory postsynaptic potential (EPSP)",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:195,"Inhibition, NMDARs",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:352,"N/A, Neurodegeneration",AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:52,"Decreased, Calcium influx",KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:201,"Binding of antagonist, NMDA receptors",MolecularInitiatingEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:381,Reduced levels of BDNF,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:55,"Increase, Cell injury/death",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:341,"Impairment, Learning and memory",AdverseOutcome,Neuron_Network_Behavior,AOP-Wiki
+Event:382,"Aberrant, Dendritic morphology",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:385,Decrease of synaptogenesis,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:386,Decrease of neuronal network function,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:383,"Reduced, Presynaptic release of glutamate",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1487,"Binding, Thiol/seleno-proteins involved in protection against oxidative stress",MolecularInitiatingEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:1392,"Increase, Oxidative Stress",KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:1488,Glutamate dyshomeostasis,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1492,Tissue resident cell activation,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1493,Increased Pro-inflammatory mediators,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1538,Decreased protection against oxidative stress,KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:279,"Thyroperoxidase, Inhibition",MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:277,"Thyroid hormone synthesis, Decreased",KeyEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:402,"Cognitive function, decreased",AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:388,"Overactivation, NMDARs",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:389,"Increased, Intracellular Calcium overload",KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:618,"Decreased, Neuronal network function in adult brain",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:875,"Binding of agonist, Ionotropic glutamate receptors",MolecularInitiatingEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:425,Decrease of Thyroidal iodide,KeyEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:851,Decrease of GABAergic interneurons,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:424,"Inhibition, Na+/I- symporter (NIS)",MolecularInitiatingEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:186,"Altered, Neuroanatomy",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:192,"Altered, Neurophysiology",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:957,"Binding, Transthyretin in serum",MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:958,"Displacement, Serum thyroxine (T4) from transthyretin",KeyEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:959,"Increased, Free serum thyroxine (T4)",KeyEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:1317,"Decreased, serotonin transporter activity",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1320,"Increased, extracellular serotonin",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1321,"Increased, intracellular sodium (Na+)",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1323,"Decreased, intracellular serotonin",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1324,"Decreased, packaged serotonin",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1325,"Decreased, synaptic release",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1326,"Increased, 5-HT3 (5-hydroxytryptamine)",KeyEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:1334,"Increase, cortisone",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:122,"Increase, Glucocorticoid receptor activation",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1336,"Activation, 5-HT2A (Serotonin 2A)",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1337,"Activate, PLC (Phospholipase C)",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1338,"Increase, inositol triphosphate",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1339,"Increase, intracellular calcium",KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:1344,"Increased, seizure",AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:1347,"Decreased, extracellular serotonin",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1348,"Increase, seizure",AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:1349,"Activated, presynaptic neuron 1",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1350,"Increased, glutamate",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1351,"Activated, NMDA receptor",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1352,"Activated, voltage-gated sodium channel",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1353,Binding to voltage-gated sodium channel,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1354,"Treat, carbamazepine",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1355,"Activated, membrane depolarization",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1362,"Increased, hippocampal hyperdepolarization",AdverseOutcome,Neuron_Network_Behavior,AOP-Wiki
+Event:1397,"Increased, serotonin transporter activity",MolecularInitiatingEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1398,"Increased, intracellular serotonin",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1399,"Increased, packaged serotonin",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1400,"Increased, synaptic release",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1401,"Decreased, 5-HT3",KeyEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:1508,CYP2E1 Activation,MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1509,Protein Adduct Formation,MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1511,Lipid Peroxidation,KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:1512,Unfolded Protein Response,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1513,General Apoptosis,KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:1514,Neurodegeneration,AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:1502,Histone deacetylase inhibition,MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1503,"Histone acetylation, increase",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1239,"Altered, Gene Expression",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1560,"Cell differentiation, altered",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1561,Neural tube defects,AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:1580,Binding of microtubule stabilizing agents (MSA) to microtubules,MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1581,Disturbance in microtubule dynamic instability,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1582,Impaired axonial transport,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1583,Sensory axonal peripheral neuropathy,AdverseOutcome,Neuron_Network_Behavior,AOP-Wiki
+Event:12,Acetylcholinesterase (AchE) Inhibition,MolecularInitiatingEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:10,Acetylcholine accumulation in synapses,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1602,Increased Muscarinic Acetylcholine Receptors,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1623,"Occurrence, Focal Seizure",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1788,Status epilepticus,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1656,"Antagonism, Thyroid Receptor",MolecularInitiatingEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:1739,Binding to ACE2,MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1841,Encephalitis,AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:2093,Brain thyroid hormone (T4/T3) decreased,KeyEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:39,Increased Cholinergic Signaling,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1816,Mitochondrial dysfunction EMPTY,KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:1941,Memory Loss,AdverseOutcome,Neuron_Network_Behavior,AOP-Wiki
+Event:1942,"Accumulation, Cytosolic toxic Tau oligomers",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1943,Hyperphosphorylation of Tau,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1945,Dysfunctional Autophagy,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1944,Synaptic dysfunction,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1686,Deposition of Energy,MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1194,"Increase, DNA damage",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1974,Activation of Tumor Protein 53,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1978,"Increase risk, microcephaly",AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:1979,Premature cell differentiation,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1262,Apoptosis,KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:2200,"decline, neural progenitor cells",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1977,Disruption of sodium channel gating kinetics,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1983,"Disruption, action potential generation",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2005,Altered neurotransmission in development,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2023,Inhibition of Ceramide Synthase,MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2024,Reduced complex sphingolipids,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2025,Affected folate transporter,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2026,decreased folate uptake,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2033,Increased sphingolipid-1-phosphate,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1391,Activation of Cyp2E1,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:18,"Activation, AhR",MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:850,"Induction, CYP1A2/CYP1A5",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2036,Activation of metabotropic glutamate receptor,MolecularInitiatingEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2037,Inositol triphosphate receptor activation,MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2038,Activation of calpain signalling,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1825,"Increase, Cell death",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2039,Inhibition GABAA receptor,MolecularInitiatingEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:1527,"Increase, Cell membrane depolarization",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2017,Endoplasmic reticulum stress,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1547,Mitochondrial Injury,KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:2187,"Opening, voltage-gated calcium channels",MolecularInitiatingEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:2188,"Activation, caspases",KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:1585,Proteasomal dysfunction,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1812,"Increase, Cytochrome c release",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1605,Accumulation of misfolded proteins,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2195,"Increase, CNS Neural cell death",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2196,"Decrease, elavl3",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2197,"Decrease, sox10",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2198,"Decrease, mbp",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2150,Neurological disorder,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:191,Neuronal dysfunction,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:637,"impaired, Learning and memory",AdverseOutcome,Neuron_Network_Behavior,AOP-Wiki
+Event:2078,Loss of drebrin,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2151,"Disruption, neurotransmitter release",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1018,"Activation, Glutamate-gated chloride channels",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2242,"Abnormality, dendritic spine morphology",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2097,"Increase, Pro-Inflammatory Mediators",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2098,"Increase, Abnormal Neural Remodeling",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1635,"Increase, DNA strand breaks",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2244,Altered Stress Response Signaling,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2105,"Decreased, myelin basic protein expression in oligodendrocytes",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2107,Hypomyelination,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2108,"Altered, white brain matter",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2115,"Altered, cholesterol metabolism",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1115,"Increase, Reactive oxygen species",MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1998,"Activation, Microglia",KeyEvent,Microglia_Glia_Immune,AOP-Wiki
+Event:2123,"decreased, Bcl-2 expression",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2124,"increased, Bax expression",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2186,Ryanodine receptor activation,MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2148,Increased LCN2/iron complex  binds to SLC22A17 receptor in neuron,MolecularInitiatingEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2149,Increased intracelluar Iron accumulation,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2146,"Activation of mitogen-activated protein kinase kinase, extracellular signal-regulated kinase 1/2",MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2201,"Agonism, Retinoic acid receptor",MolecularInitiatingEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:2202,Altered expression of cell cycle genes,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2203,Decreased proliferation of cortical neural progenitor cells,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2204,Altered brain morphology,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2420,"Increased, Retinoic Acid Receptor Activation",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:112,"Antagonism, Estrogen receptor",MolecularInitiatingEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:2207,"inhibition, EKR1/2 signaling pathway",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2208,"Aberrant, synaptic formation and plasticity",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2209,autism-like behavior,AdverseOutcome,Neuron_Network_Behavior,AOP-Wiki
+Event:2210,Reduced cortical thickness,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2216,Binding of antagonist to thyroid hormone receptor,MolecularInitiatingEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:2218,Binding of (ant)agonist to liver X receptor,MolecularInitiatingEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:2219,Binding of (ant)agonist to peroxisome proliferator–activated receptor alpha,MolecularInitiatingEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:2221,Altered Liver X receptor activity,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2223,Reduced number of oligodendrocytes,KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2231,Locomotor function. Impaired,AdverseOutcome,Neuron_Network_Behavior,AOP-Wiki
+Event:2029,protein-coupled estrogen receptor 1 (GPER) activation,MolecularInitiatingEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:2233,"Decreased, ERαβ heterodimers",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2262,"Neuropathy target esterase, inhibited",MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2263,"Lysolecithin, increased",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2264,"Lysolecithin cell membrane integration, increased",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2265,"Oligodendrocyte death, increased",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2266,"Demyelination, increased",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2267,"Delayed neuropathy, increased",AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:149,"Increase, Inflammation",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1542,"Inhibition, Mitochondrial complex III",MolecularInitiatingEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:2118,"Succinate dehydrogenase, inhibited",MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1543,Mitochondrial Complex IV inhibition,MolecularInitiatingEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:2362,Redox cycling of a chemical by mitochondria,MolecularInitiatingEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:2363,Elevated mitochondrial ROS and dysfunction,KeyEvent,Mitochondria_Stress_Hub,AOP-Wiki
+Event:2258,"Inhibition, monocarboxylate transporter 8 (MCT8)",MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1505,"Increase, Cell cycle disruption",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2376,"Inhibition, organic anion-transporting polypeptide 1C1 (OATP1C1)",MolecularInitiatingEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1002,"Inhibition, Deiodinase 2",MolecularInitiatingEvent,Neuroendocrine_Thyroid,AOP-Wiki
+Event:2377,"Decrease, neural network maturation",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2378,Impaired axonal insulation,KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2379,Disruption of the regulatory function of dopamine signaling components.,MolecularInitiatingEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2380,"Increase, transcription of the dopamine transporter (SLC6A3) gene",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2381,"Increase, transcription of the dopamine receptor (drd) gene.",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:746,"Increase, Dopaminergic activity",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:602,"Increased, Ataxia, paralysis, or hyperactivity",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:1005,"Reduced, Swimming performance",KeyEvent,Other_Molecular_Pathway,AOP-Wiki
+Event:2382,"Increase, nerve spasm",AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+Event:2448,"Brain insulin-degrading enzyme (IDE), inhibition",MolecularInitiatingEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2449,"Brain amyloid-beta (Aβ) accumulation, increased",KeyEvent,Neuron_Network_Behavior,AOP-Wiki
+Event:2450,Cognitive Decline,AdverseOutcome,Other_Molecular_Pathway,AOP-Wiki
+PK:CYP1A2_Inh,CYP1A2 Inhibition,PK_Metabolism,Metabolism_CYP,NeuroMix_Curated
+PK:CYP2C9_Inh,CYP2C9 Inhibition,PK_Metabolism,Metabolism_CYP,NeuroMix_Curated
+PK:CYP2C19_Inh,CYP2C19 Inhibition,PK_Metabolism,Metabolism_CYP,NeuroMix_Curated
+PK:CYP2D6_Inh,CYP2D6 Inhibition,PK_Metabolism,Metabolism_CYP,NeuroMix_Curated
+PK:CYP3A4_Inh,CYP3A4 Inhibition,PK_Metabolism,Metabolism_CYP,NeuroMix_Curated
+PK:CYP2C9_Sub,CYP2C9 Substrate,PK_Metabolism,Metabolism_CYP,NeuroMix_Curated
+PK:CYP2D6_Sub,CYP2D6 Substrate,PK_Metabolism,Metabolism_CYP,NeuroMix_Curated
+PK:CYP3A4_Sub,CYP3A4 Substrate,PK_Metabolism,Metabolism_CYP,NeuroMix_Curated
+PK:Metabolic_Gate,Hepatic Metabolic Bioactivation / Detox Gate,PK_Gate,Metabolism_CYP,NeuroMix_Curated
+BBB:Pgp_Inh,P-gp Efflux Transporter Inhibition,PK_BBB,BBB_Vascular,NeuroMix_Curated
+BBB:Permeability,Blood-Brain Barrier Passive Permeability (B3DB),PK_BBB,BBB_Vascular,NeuroMix_Curated
+BBB:Brain_Bioavail,Effective Brain Parenchyma Bioavailability Gate,PK_Gate,BBB_Vascular,NeuroMix_Curated
+MG:TLR4_NFkB,Microglia TLR4/NF-kB Pathway Activation,KeyEvent,Microglia_Glia_Immune,NeuroMix_Curated
+MG:NLRP3,Microglia NLRP3 Inflammasome Activation,KeyEvent,Microglia_Glia_Immune,NeuroMix_Curated
+MG:iNOS_ROS,Microglia iNOS / ROS Release,KeyEvent,Microglia_Glia_Immune,NeuroMix_Curated
+MG:IL1b_TNFa,Microglia Pro-inflammatory Cytokines (IL-1b/TNF-a),KeyEvent,Microglia_Glia_Immune,NeuroMix_Curated
+MG:Synaptic_Pruning,Microglia Aberrant Synaptic Pruning,KeyEvent,Microglia_Glia_Immune,NeuroMix_Curated
+AS:GLT1_Loss,Astrocyte Glutamate Uptake (GLT-1/EAAT2) Impairment,KeyEvent,Astrocyte_Support,NeuroMix_Curated

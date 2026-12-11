@@ -1,0 +1,5 @@
+name_a,smiles_a,name_b,smiles_b
+Prochloraz,CCCN(CCOc1c(Cl)cc(Cl)cc1Cl)C(=O)n1ccnc1,Deltamethrin,CC1(C)C(C=C(Br)Br)C1C(=O)OC(C#N)c1cccc(Oc2ccccc2)c1
+Carbofuran,CNC(=O)Oc1cccc2c1OC(C)(C)C2,Atrazine,CCNC1=NC(=NC(=N1)Cl)NC(C)C
+Carbaryl,CNC(=O)Oc1cccc2ccccc12,Atrazine,CCNC1=NC(=NC(=N1)Cl)NC(C)C
+PFOS,O=S(=O)(O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,Pyrene,c1cc2ccc3cccc4ccc(c1)c2c34

@@ -1,0 +1,31 @@
+# Python & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Large intermediate training artifacts (keep compact pretrained inference weights in weights/)
+*.pt
+*.pth
+*.pkl
+*.npz
+*.zip
+!weights/*.pt
+!weights/*.npz
+
+# Raw data, local runs & logs
+data/raw/
+results/
+models/
+*.log
+.env
+
+# Notebooks & OS/IDE artifacts
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

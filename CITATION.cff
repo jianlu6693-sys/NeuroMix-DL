@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "NeuroMix-DL: Mechanism-Guided Multi-Compartment Graph Learning for Developmental Neurotoxicity and Environmental Mixture Prioritization"
+message: "If you use NeuroMix-DL, NeuroMixKG, or the interactive SMILES web server in your research, please cite this work."
+type: software
+authors:
+  - family-names: Lu
+    given-names: Jian
+  - family-names: Zhou
+    given-names: Yumeng
+  - family-names: Zhou
+    given-names: Yuchen
+  - family-names: Chen
+    given-names: Liyi
+  - family-names: Hu
+    given-names: Yufan
+  - family-names: Wang
+    given-names: Kexue
+  - family-names: Fu
+    given-names: Xianmei
+  - family-names: Xu
+    given-names: Yanxin
+  - family-names: Li
+    given-names: Liping
+  - family-names: Liu
+    given-names: Qiuqian
+  - family-names: Cai
+    given-names: Tongjian
+    email: tongjian.cai@tmmu.edu.cn
+    affiliation: "Department of Disease Prevention and Control, Daping Hospital, State Key Laboratory of Trauma and Chemical Poisoning, Chongqing 400042, China"
+license: MIT
+keywords:
+  - developmental neurotoxicity
+  - chemical mixtures
+  - graph neural networks
+  - adverse outcome pathway
+  - knowledge graph
+  - applicability domain
+  - new approach methodologies

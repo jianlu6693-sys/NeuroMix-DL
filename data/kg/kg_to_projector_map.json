@@ -1,0 +1,264 @@
+{
+  "Event:887": [
+    "TC:TOX21_MMP_ratio_down",
+    "TC:TOX21_MMP_ratio_up",
+    "TC:TOX21_MMP_viability",
+    "Tox21:SR-MMP"
+  ],
+  "Event:888": [
+    "TC:TOX21_MMP_ratio_down",
+    "TC:TOX21_MMP_ratio_up",
+    "TC:TOX21_MMP_viability",
+    "Tox21:SR-MMP"
+  ],
+  "Event:177": [
+    "TC:TOX21_MMP_ratio_down",
+    "TC:TOX21_MMP_ratio_up",
+    "TC:TOX21_MMP_viability",
+    "Tox21:SR-MMP"
+  ],
+  "Event:188": [
+    "TC:BSK_3C_IL8_down",
+    "TC:BSK_BE3C_IL1a_down",
+    "TC:BSK_CASM3C_IL8_down",
+    "TC:BSK_KF3CT_IL1a_down",
+    "TC:BSK_LPS_IL1a_down",
+    "TC:BSK_LPS_IL8_down",
+    "TC:BSK_LPS_TNFa_down",
+    "TC:BSK_LPS_TNFa_up",
+    "TC:BSK_SAg_IL8_down",
+    "TC:BSK_SAg_IL8_up",
+    "TC:BSK_hDFCGF_IL8_down",
+    "TC:TOX21_NFkB_BLA_agonist_ch1",
+    "TC:TOX21_NFkB_BLA_agonist_ch2",
+    "TC:TOX21_NFkB_BLA_agonist_ratio",
+    "TC:TOX21_NFkB_BLA_agonist_viability"
+  ],
+  "Event:896": [
+    "AO:Zebrafish_Behavior_AnyHit"
+  ],
+  "Event:239": [
+    "TC:ATG_PXRE_CIS_dn",
+    "TC:ATG_PXRE_CIS_up",
+    "TC:ATG_PXR_TRANS_up",
+    "TC:NVS_NR_hPXR"
+  ],
+  "Event:669": [
+    "KE:Cortical_Neurite_Synapse_Loss",
+    "KE:MEA_Network_AnyHit"
+  ],
+  "Event:682": [
+    "KE:Cortical_Neurite_Synapse_Loss",
+    "KE:MEA_Network_AnyHit"
+  ],
+  "Event:55": [
+    "TC:APR_Hepat_Apoptosis_24hr_up",
+    "TC:APR_Hepat_Apoptosis_48hr_up",
+    "TC:TOX21_ARE_BLA_agonist_viability",
+    "TC:TOX21_MMP_viability",
+    "TC:TOX21_NFkB_BLA_agonist_viability",
+    "Tox21:SR-p53"
+  ],
+  "Event:386": [
+    "KE:Cortical_Neurite_Synapse_Loss",
+    "KE:MEA_Network_AnyHit"
+  ],
+  "Event:383": [
+    "KE:Cortical_Neurite_Synapse_Loss",
+    "KE:MEA_Network_AnyHit"
+  ],
+  "Event:1487": [
+    "TC:APR_HepG2_OxidativeStress_24h_up",
+    "TC:APR_HepG2_OxidativeStress_72h_up",
+    "TC:ATG_NRF2_ARE_CIS_dn",
+    "TC:ATG_NRF2_ARE_CIS_up",
+    "TC:OT_AR_ARELUC_AG_1440",
+    "TC:TOX21_ARE_BLA_Agonist_ch1",
+    "TC:TOX21_ARE_BLA_Agonist_ch2",
+    "TC:TOX21_ARE_BLA_agonist_ratio",
+    "TC:TOX21_ARE_BLA_agonist_viability",
+    "Tox21:SR-ARE"
+  ],
+  "Event:1392": [
+    "TC:APR_HepG2_OxidativeStress_24h_up",
+    "TC:APR_HepG2_OxidativeStress_72h_up",
+    "TC:ATG_NRF2_ARE_CIS_dn",
+    "TC:ATG_NRF2_ARE_CIS_up",
+    "TC:OT_AR_ARELUC_AG_1440",
+    "TC:TOX21_ARE_BLA_Agonist_ch1",
+    "TC:TOX21_ARE_BLA_Agonist_ch2",
+    "TC:TOX21_ARE_BLA_agonist_ratio",
+    "TC:TOX21_ARE_BLA_agonist_viability",
+    "Tox21:SR-ARE"
+  ],
+  "Event:1538": [
+    "TC:APR_HepG2_OxidativeStress_24h_up",
+    "TC:APR_HepG2_OxidativeStress_72h_up",
+    "TC:ATG_NRF2_ARE_CIS_dn",
+    "TC:ATG_NRF2_ARE_CIS_up",
+    "TC:OT_AR_ARELUC_AG_1440",
+    "TC:TOX21_ARE_BLA_Agonist_ch1",
+    "TC:TOX21_ARE_BLA_Agonist_ch2",
+    "TC:TOX21_ARE_BLA_agonist_ratio",
+    "TC:TOX21_ARE_BLA_agonist_viability",
+    "Tox21:SR-ARE"
+  ],
+  "Event:279": [
+    "TC:NCCT_TPO_AUR_dn"
+  ],
+  "Event:618": [
+    "KE:Cortical_Neurite_Synapse_Loss",
+    "KE:MEA_Network_AnyHit"
+  ],
+  "Event:1325": [
+    "KE:Cortical_Neurite_Synapse_Loss",
+    "KE:MEA_Network_AnyHit"
+  ],
+  "Event:1349": [
+    "KE:Cortical_Neurite_Synapse_Loss",
+    "KE:MEA_Network_AnyHit"
+  ],
+  "Event:1400": [
+    "KE:Cortical_Neurite_Synapse_Loss",
+    "KE:MEA_Network_AnyHit"
+  ],
+  "Event:1513": [
+    "TC:APR_Hepat_Apoptosis_24hr_up",
+    "TC:APR_Hepat_Apoptosis_48hr_up",
+    "TC:TOX21_ARE_BLA_agonist_viability",
+    "TC:TOX21_MMP_viability",
+    "TC:TOX21_NFkB_BLA_agonist_viability",
+    "Tox21:SR-p53"
+  ],
+  "Event:1656": [
+    "TC:TOX21_TR_LUC_GH3_Antagonist"
+  ],
+  "Event:1816": [
+    "TC:TOX21_MMP_ratio_down",
+    "TC:TOX21_MMP_ratio_up",
+    "TC:TOX21_MMP_viability",
+    "Tox21:SR-MMP"
+  ],
+  "Event:1944": [
+    "KE:Cortical_Neurite_Synapse_Loss",
+    "KE:MEA_Network_AnyHit"
+  ],
+  "Event:1262": [
+    "TC:APR_Hepat_Apoptosis_24hr_up",
+    "TC:APR_Hepat_Apoptosis_48hr_up",
+    "TC:TOX21_ARE_BLA_agonist_viability",
+    "TC:TOX21_MMP_viability",
+    "TC:TOX21_NFkB_BLA_agonist_viability",
+    "Tox21:SR-p53"
+  ],
+  "Event:18": [
+    "TC:ATG_Ahr_CIS_dn",
+    "TC:ATG_Ahr_CIS_up",
+    "TC:TOX21_AhR_LUC_Agonist",
+    "Tox21:NR-AhR"
+  ],
+  "Event:1547": [
+    "TC:TOX21_MMP_ratio_down",
+    "TC:TOX21_MMP_ratio_up",
+    "TC:TOX21_MMP_viability",
+    "Tox21:SR-MMP"
+  ],
+  "Event:2208": [
+    "KE:Cortical_Neurite_Synapse_Loss",
+    "KE:MEA_Network_AnyHit"
+  ],
+  "Event:2231": [
+    "AO:Zebrafish_Behavior_AnyHit"
+  ],
+  "Event:1542": [
+    "TC:TOX21_MMP_ratio_down",
+    "TC:TOX21_MMP_ratio_up",
+    "TC:TOX21_MMP_viability",
+    "Tox21:SR-MMP"
+  ],
+  "Event:1543": [
+    "TC:TOX21_MMP_ratio_down",
+    "TC:TOX21_MMP_ratio_up",
+    "TC:TOX21_MMP_viability",
+    "Tox21:SR-MMP"
+  ],
+  "Event:2363": [
+    "TC:TOX21_MMP_ratio_down",
+    "TC:TOX21_MMP_ratio_up",
+    "TC:TOX21_MMP_viability",
+    "Tox21:SR-MMP"
+  ],
+  "PK:CYP1A2_Inh": [
+    "PK:CYP1A2_Inh"
+  ],
+  "PK:CYP2C9_Inh": [
+    "PK:CYP2C9_Inh"
+  ],
+  "PK:CYP2C19_Inh": [
+    "PK:CYP2C19_Inh"
+  ],
+  "PK:CYP2D6_Inh": [
+    "PK:CYP2D6_Inh"
+  ],
+  "PK:CYP3A4_Inh": [
+    "PK:CYP3A4_Inh"
+  ],
+  "PK:CYP2C9_Sub": [
+    "PK:CYP2C9_Sub"
+  ],
+  "PK:CYP2D6_Sub": [
+    "PK:CYP2D6_Sub"
+  ],
+  "PK:CYP3A4_Sub": [
+    "PK:CYP3A4_Sub"
+  ],
+  "BBB:Pgp_Inh": [
+    "BBB:Pgp_Inh"
+  ],
+  "BBB:Permeability": [
+    "BBB:Permeability"
+  ],
+  "MG:TLR4_NFkB": [
+    "TC:TOX21_NFkB_BLA_agonist_ch1",
+    "TC:TOX21_NFkB_BLA_agonist_ch2",
+    "TC:TOX21_NFkB_BLA_agonist_ratio",
+    "TC:TOX21_NFkB_BLA_agonist_viability"
+  ],
+  "MG:iNOS_ROS": [
+    "TC:APR_HepG2_OxidativeStress_24h_up",
+    "TC:APR_HepG2_OxidativeStress_72h_up",
+    "TC:ATG_NRF2_ARE_CIS_dn",
+    "TC:ATG_NRF2_ARE_CIS_up",
+    "TC:OT_AR_ARELUC_AG_1440",
+    "TC:TOX21_ARE_BLA_Agonist_ch1",
+    "TC:TOX21_ARE_BLA_Agonist_ch2",
+    "TC:TOX21_ARE_BLA_agonist_ratio",
+    "TC:TOX21_ARE_BLA_agonist_viability",
+    "Tox21:SR-ARE"
+  ],
+  "MG:IL1b_TNFa": [
+    "TC:BSK_3C_IL8_down",
+    "TC:BSK_3C_MCP1_down",
+    "TC:BSK_4H_MCP1_down",
+    "TC:BSK_BE3C_IL1a_down",
+    "TC:BSK_CASM3C_IL6_down",
+    "TC:BSK_CASM3C_IL6_up",
+    "TC:BSK_CASM3C_IL8_down",
+    "TC:BSK_CASM3C_MCP1_down",
+    "TC:BSK_KF3CT_IL1a_down",
+    "TC:BSK_KF3CT_MCP1_down",
+    "TC:BSK_LPS_IL1a_down",
+    "TC:BSK_LPS_IL8_down",
+    "TC:BSK_LPS_MCP1_down",
+    "TC:BSK_LPS_TNFa_down",
+    "TC:BSK_LPS_TNFa_up",
+    "TC:BSK_SAg_IL8_down",
+    "TC:BSK_SAg_IL8_up",
+    "TC:BSK_SAg_MCP1_down",
+    "TC:BSK_hDFCGF_IL8_down"
+  ],
+  "MG:Synaptic_Pruning": [
+    "KE:Cortical_Neurite_Synapse_Loss",
+    "KE:MEA_Network_AnyHit"
+  ]
+}
