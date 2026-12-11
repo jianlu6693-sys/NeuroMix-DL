@@ -577,7 +577,7 @@ DEHP,CCCCC(CC)COC(=O)c1ccccc1C(=O)OCC(CC)CCCC</textarea>
   <footer class="site-footer">
     <p><strong>NeuroMix-DL</strong> is designed for regulatory New Approach Methodologies (NAMs) screening, environmental hazard prioritization, and hypothesis generation in mechanistic neurotoxicology. Predictions represent 5-seed calibrated model probabilities and non-causal reliance and should be interpreted alongside experimental dose–response and metabolic-context data.</p>
     <p class="copyright">Copyright &copy; 2026 Tongjian Cai Lab, Department of Disease Prevention and Control, Daping Hospital, State Key Laboratory of Trauma and Chemical Poisoning, Chongqing 400042, China. All rights reserved.</p>
-    <p class="copyright">State Key Laboratory of Trauma and Chemical Poisoning, Daping Hospital &nbsp;|&nbsp; Contact: <a href="mailto:tongjian.cai@tmmu.edu.cn" style="color:#475569;">tongjian.cai@tmmu.edu.cn</a></p>
+    <p class="copyright">State Key Laboratory of Trauma and Chemical Poisoning, Daping Hospital &nbsp;|&nbsp; Contact: jianlu (<a href="mailto:jianlu6693@gmail.com" style="color:#475569;">jianlu6693@gmail.com</a>)</p>
     __ICP_BLOCK__
   </footer>
 

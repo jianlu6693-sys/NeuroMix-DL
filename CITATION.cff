@@ -5,6 +5,8 @@ type: software
 authors:
   - family-names: Lu
     given-names: Jian
+    email: jianlu6693@gmail.com
+    affiliation: "Department of Disease Prevention and Control, Daping Hospital, State Key Laboratory of Trauma and Chemical Poisoning, Chongqing 400042, China"
   - family-names: Zhou
     given-names: Yumeng
   - family-names: Zhou
@@ -25,8 +27,11 @@ authors:
     given-names: Qiuqian
   - family-names: Cai
     given-names: Tongjian
-    email: tongjian.cai@tmmu.edu.cn
     affiliation: "Department of Disease Prevention and Control, Daping Hospital, State Key Laboratory of Trauma and Chemical Poisoning, Chongqing 400042, China"
+contact:
+  - name: jianlu
+    email: jianlu6693@gmail.com
+repository-code: "https://github.com/jianlu6693-sys/NeuroMix-DL"
 license: MIT
 keywords:
   - developmental neurotoxicity

@@ -100,4 +100,5 @@ docker compose up -d --build
 ## License & Contact
 
 Released under the [MIT License](LICENSE).  
-**Corresponding Author:** Tongjian Cai — Daping Hospital, State Key Laboratory of Trauma and Chemical Poisoning, Chongqing 400042, China (`tongjian.cai@tmmu.edu.cn`).
+**Contact:** jianlu (`jianlu6693@gmail.com`)  
+**Repository:** https://github.com/jianlu6693-sys/NeuroMix-DL
