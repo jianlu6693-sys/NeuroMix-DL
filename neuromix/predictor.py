@@ -126,8 +126,13 @@ class NeuroMixPredictor:
             try:
                 self._mf_tok = AutoTokenizer.from_pretrained("ibm/MoLFormer-XL-both-10pct", trust_remote_code=True)
                 self._mf_mdl = AutoModel.from_pretrained("ibm/MoLFormer-XL-both-10pct", trust_remote_code=True).to(self.device).eval()
-            except Exception as e:
-                print(f"[WARN] MoLFormer-XL unavailable ({e}); using zero-centered fallback.")
+            except Exception as e1:
+                try:
+                    # Fallback to pre-4.53 safetensors revision for PyTorch 2.0 / transformers <4.53 compatibility
+                    self._mf_tok = AutoTokenizer.from_pretrained("ibm/MoLFormer-XL-both-10pct", revision="7b12d946c1", trust_remote_code=True)
+                    self._mf_mdl = AutoModel.from_pretrained("ibm/MoLFormer-XL-both-10pct", revision="7b12d946c1", trust_remote_code=True).to(self.device).eval()
+                except Exception as e2:
+                    print(f"[WARN] MoLFormer-XL unavailable ({e1} | fallback: {e2}); using zero-centered fallback.")
 
     def _foundation_embed(self, iso_smi: str):
         if iso_smi in self._emb_cache:
