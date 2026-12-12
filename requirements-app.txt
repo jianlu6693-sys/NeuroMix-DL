@@ -1,9 +1,10 @@
 numpy>=1.24,<2.3
 scipy>=1.11
 rdkit>=2023.9
-torch>=2.1
+torch>=2.2
 torch_geometric>=2.5
-transformers>=4.40
-huggingface_hub>=0.23
+transformers>=4.53,<5.0
+huggingface_hub>=0.34,<1.0
+safetensors>=0.4
 einops>=0.7
 sentencepiece>=0.2

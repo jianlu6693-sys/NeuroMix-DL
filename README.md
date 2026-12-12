@@ -1,4 +1,16 @@
-# NeuroMix-DL: Mechanism-Informed Multi-Compartment Graph Learning for Prioritizing Potential Neurotoxic Environmental Chemical Mixtures
+---
+title: NeuroMix-DL
+emoji: 🧠
+colorFrom: blue
+colorTo: green
+sdk: docker
+app_port: 7860
+pinned: false
+license: mit
+short_description: Mechanism-informed environmental neurotoxicity & mixture triage
+---
+
+# NeuroMix-DL: Mechanism-Informed Multi-Compartment Graph Learning Links Toxicokinetic Bioactivation to Eco- and Human Neurotoxicity of Environmental Chemical Mixtures
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)

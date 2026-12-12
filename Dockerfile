@@ -15,15 +15,23 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 RUN useradd -m -u 1000 user
 USER user
 ENV HOME=/home/user \
-    PATH=/home/user/.local/bin:$PATH
+    PATH=/home/user/.local/bin:$PATH \
+    HF_HOME=/home/user/.cache/huggingface
 
 WORKDIR $HOME/app
 
-# Install lightweight CPU-only PyTorch + PyG + RDKit for fast builds & <0.3s SMILES inference
+# Install lightweight CPU-only PyTorch + PyG + RDKit + Transformers
 COPY --chown=user requirements-app.txt .
 RUN pip install --user --upgrade pip && \
-    pip install --user torch --index-url https://download.pytorch.org/whl/cpu && \
+    pip install --user "torch>=2.2,<2.7" --index-url https://download.pytorch.org/whl/cpu && \
     pip install --user -r requirements-app.txt
+
+# Pre-cache chemical foundation models during build for instant cold-start (<5s)
+RUN python -c "from transformers import AutoTokenizer, AutoModel; \
+    AutoTokenizer.from_pretrained('DeepChem/ChemBERTa-77M-MTR'); \
+    AutoModel.from_pretrained('DeepChem/ChemBERTa-77M-MTR'); \
+    AutoTokenizer.from_pretrained('ibm/MoLFormer-XL-both-10pct', trust_remote_code=True); \
+    AutoModel.from_pretrained('ibm/MoLFormer-XL-both-10pct', trust_remote_code=True)"
 
 # Copy reusable model library, web app, and compact FP16 pretrained weights
 COPY --chown=user neuromix ./neuromix
