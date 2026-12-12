@@ -12,11 +12,14 @@ short_description: Mechanism-informed environmental neurotoxicity & mixture tria
 
 # NeuroMix-DL: Mechanism-Informed Multi-Compartment Graph Learning Links Toxicokinetic Bioactivation to Eco- and Human Neurotoxicity of Environmental Chemical Mixtures
 
+[![Live Web Server](https://img.shields.io/badge/Live%20Web%20Server-ModelScope%20Studio-0F766E.svg)](https://www.modelscope.cn/studios/jianlu6693/NeuroMix-DL)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.1%2B-EE4C2C.svg)](https://pytorch.org/)
 [![PyTorch Geometric](https://img.shields.io/badge/PyTorch%20Geometric-2.5%2B-3C2179.svg)](https://pyg.org/)
 [![Docker Ready](https://img.shields.io/badge/Docker-Ready-2496ED.svg)](Dockerfile)
+
+> **Live Online Web Platform (Free, No Login Required):** https://www.modelscope.cn/studios/jianlu6693/NeuroMix-DL
 
 **NeuroMix-DL** is a leakage-audited, mechanism-informed multi-compartment graph learning framework anchored to an acyclic neurotoxicity knowledge graph (**NeuroMixKG**: 236 biological/pharmacokinetic entities, 407 directed key event relationships [KERs], 107 assay-anchored nodes). It predicts single-chemical developmental neurotoxicity (DNT), calibrated three-state binary chemical-mixture interactions (**Antagonistic / Additive / Synergistic** with Gaussian-coupled signed $\Delta_{\text{Bliss}}$), baseline-neutralized six-compartment counterfactual model reliance, and Tanimoto–Mahalanobis applicability-domain (AD) diagnostics with epistemic uncertainty directly from SMILES.
 
