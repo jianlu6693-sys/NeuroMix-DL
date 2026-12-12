@@ -459,7 +459,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div class="card">
       <div class="card-head">
         <h2 class="card-title">Input SMILES to predict Single-Chemical Neurotoxicity &amp; DNT:</h2>
-        <a class="template-link" href="/api/template.csv" download="NeuroMix_DL_Batch_Template.csv">Download Batch Template.csv</a>
+        <a class="template-link" href="api/template.csv" download="NeuroMix_DL_Batch_Template.csv">Download Batch Template.csv</a>
       </div>
       <p class="hint-line">&bull; Single prediction &rarr; Enter SMILES and click <strong>"Predict"</strong>; Batch prediction &rarr; Click <strong>"Upload CSV &amp; Predict"</strong> or switch to Tab 3.</p>
       <label for="smi-single">Organic Chemical SMILES :</label>
@@ -554,7 +554,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div class="card">
       <div class="card-head">
         <h2 class="card-title">Batch SMILES Screening (Up to 500 Organic Chemicals per Run):</h2>
-        <a class="template-link" href="/api/template.csv" download="NeuroMix_DL_Batch_Template.csv">Download Batch Template.csv</a>
+        <a class="template-link" href="api/template.csv" download="NeuroMix_DL_Batch_Template.csv">Download Batch Template.csv</a>
       </div>
       <p class="hint-line">&bull; Upload a CSV file (<code>Name,SMILES</code> or <code>SMILES</code>) or paste one chemical per line below.</p>
       <label for="smi-batch">Chemical List (<code>Name,SMILES</code> or plain <code>SMILES</code>) :</label>
@@ -649,7 +649,7 @@ async function runSingle() {
   out.innerHTML = '<div class="card">Running 5-seed calibrated multimodal graph inference...</div>';
   const smi = document.getElementById('smi-single').value;
   try {
-    const res = await fetch('/api/predict_single', {
+    const res = await fetch('api/predict_single', {
       method: 'POST',
       headers: {'Content-Type': 'application/json'},
       body: JSON.stringify({smiles: smi})
@@ -732,7 +732,7 @@ async function runMixture() {
   const out = document.getElementById('out-mixture');
   out.innerHTML = '<div class="card">Running 5-seed Layer 3 mixture prediction &amp; 6-compartment counterfactuals...</div>';
   try {
-    const res = await fetch('/api/predict_mixture', {
+    const res = await fetch('api/predict_mixture', {
       method: 'POST',
       headers: {'Content-Type': 'application/json'},
       body: JSON.stringify({
@@ -812,7 +812,7 @@ async function runBatch() {
   out.innerHTML = '<div class="card">Screening batch SMILES...</div>';
   const lines = document.getElementById('smi-batch').value.split('\n').map(x => x.trim()).filter(Boolean);
   try {
-    const res = await fetch('/api/predict_batch', {
+    const res = await fetch('api/predict_batch', {
       method: 'POST',
       headers: {'Content-Type': 'application/json'},
       body: JSON.stringify({lines})
@@ -873,7 +873,7 @@ def build_html_page() -> str:
 class NeuroMixHandler(BaseHTTPRequestHandler):
     def _send_common_headers(self):
         self.send_header("X-Content-Type-Options", "nosniff")
-        self.send_header("X-Frame-Options", "SAMEORIGIN")
+        self.send_header("Content-Security-Policy", "frame-ancestors *")
 
     def _send_json(self, obj, code=200):
         data = json.dumps(obj, ensure_ascii=False).encode("utf-8")
@@ -894,7 +894,7 @@ class NeuroMixHandler(BaseHTTPRequestHandler):
             self.send_header("Content-Length", str(len(data)))
             self.end_headers()
             self.wfile.write(data)
-        elif path == "/api/template.csv":
+        elif path.endswith("/api/template.csv"):
             data = BATCH_TEMPLATE_CSV.encode("utf-8")
             self.send_response(200)
             self._send_common_headers()
@@ -916,11 +916,11 @@ class NeuroMixHandler(BaseHTTPRequestHandler):
                 return
             payload = json.loads(self.rfile.read(length).decode("utf-8"))
             path = self.path.split("?", 1)[0]
-            if path == "/api/predict_single":
+            if path.endswith("/api/predict_single"):
                 self._send_json(PREDICTOR.predict_single(payload.get("smiles", "")))
-            elif path == "/api/predict_mixture":
+            elif path.endswith("/api/predict_mixture"):
                 self._send_json(PREDICTOR.predict_mixture(payload.get("smiles_a", ""), payload.get("smiles_b", "")))
-            elif path == "/api/predict_batch":
+            elif path.endswith("/api/predict_batch"):
                 lines = payload.get("lines", [])
                 if len(lines) > MAX_BATCH_ITEMS:
                     self._send_json({"ok": False, "error": f"Batch size exceeds web limit ({MAX_BATCH_ITEMS} chemicals per run)."}, code=400)
